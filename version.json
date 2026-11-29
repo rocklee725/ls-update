@@ -1,8 +1,8 @@
 {
-  "versionCode": 15,
-  "versionName": "15.0",
-  "apkUrl": "https://github.com/rocklee725/ls-update/releases/download/v15/luoshen.apk",
-  "sha256": "82202f789b767c51e9745015897e8c9552d92eb3830b6b2019ff001cf39657c6",
-  "size": 3712226,
-  "notes": "选集页可切换片源；首页去掉时钟。"
+  "versionCode": 16,
+  "versionName": "16.0",
+  "apkUrl": "https://github.com/rocklee725/ls-update/releases/download/v16/luoshen.apk",
+  "sha256": "e8e0bbb58954ee1d5d4db63da8c0644b446f35e1ce947a3d48d3c6a818f306d6",
+  "size": 3755069,
+  "notes": "新增自动更新：有新版本时自动提示，设置里可手动检查更新。"
 }
