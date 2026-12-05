@@ -1,8 +1,8 @@
 {
-  "versionCode": 6,
-  "versionName": "6.0",
-  "apkUrl": "https://github.com/rocklee725/ls-update/releases/download/mm-v6/meimei.apk",
-  "sha256": "d504a2f3b9e8f1ceacc0b4576ccee7c5c551a728a7a70dedb323f3d40ac612ce",
-  "size": 3790732,
-  "notes": "加入备用片源和广告过滤；导航改为「设置」，顶部就能检查更新；选集双击开播；播放设置能关闭；列表打开更快。"
+  "versionCode": 7,
+  "versionName": "7.0",
+  "apkUrl": "https://github.com/rocklee725/ls-update/releases/download/mm-v7/meimei.apk",
+  "sha256": "0e1e229a2709fc77a309a024c28162e275dfd7892044e8cfa5fc3b6ccf6d0baa",
+  "size": 3790392,
+  "notes": "详情页选集点一次就播放。"
 }
