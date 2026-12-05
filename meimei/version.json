@@ -1,8 +1,8 @@
 {
-  "versionCode": 7,
-  "versionName": "7.0",
-  "apkUrl": "https://github.com/rocklee725/ls-update/releases/download/mm-v7/meimei.apk",
-  "sha256": "0e1e229a2709fc77a309a024c28162e275dfd7892044e8cfa5fc3b6ccf6d0baa",
-  "size": 3790392,
-  "notes": "详情页选集点一次就播放。"
+  "versionCode": 8,
+  "versionName": "8.0",
+  "apkUrl": "https://github.com/rocklee725/ls-update/releases/download/mm-v8/meimei.apk",
+  "sha256": "bf414fbaf3b3bd8abc2c81b07a226a03d63563e8951648344ca71f5292602e0c",
+  "size": 3791133,
+  "notes": "综艺播完自动下一集会跳过纯享、加更、花絮等附属内容，直接播下一期正片。"
 }

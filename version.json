@@ -1,8 +1,8 @@
 {
-  "versionCode": 19,
-  "versionName": "19.0",
-  "apkUrl": "https://github.com/rocklee725/ls-update/releases/download/v19/luoshen.apk",
-  "sha256": "eada751614f4bf93cc532d35a07cddd7fee8663538487a3a63a79e252a8bddf7",
-  "size": 3759197,
-  "notes": "详情页选集点一次就播放。"
+  "versionCode": 20,
+  "versionName": "20.0",
+  "apkUrl": "https://github.com/rocklee725/ls-update/releases/download/v20/luoshen.apk",
+  "sha256": "e32dc402761e671efecb624e414187f1f4e64307e5c5cff93492390be936d800",
+  "size": 3759771,
+  "notes": "综艺播完自动下一集会跳过纯享、加更、花絮等附属内容，直接播下一期正片。"
 }
