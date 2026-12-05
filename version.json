@@ -1,8 +1,8 @@
 {
-  "versionCode": 17,
-  "versionName": "17.0",
-  "apkUrl": "https://github.com/rocklee725/ls-update/releases/download/v17/luoshen.apk",
-  "sha256": "4af9ea966145bb46a6193f22c9a983b83a55ffd1bc928f89e0a09f46ff3af31a",
-  "size": 3759075,
-  "notes": "选集连按两下可直接播放；播放设置可用返回键或点左侧画面关闭；首页和分类列表先显示上次内容再刷新，打开更快。"
+  "versionCode": 18,
+  "versionName": "18.0",
+  "apkUrl": "https://github.com/rocklee725/ls-update/releases/download/v18/luoshen.apk",
+  "sha256": "d748c625487983ad82e53920d4ac6322509da95591f673bad92ddcf9b4decfa7",
+  "size": 3759530,
+  "notes": "导航最右边改为「设置」，设置页顶部可检查更新；检查更新更及时。"
 }
